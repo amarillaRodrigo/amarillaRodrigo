@@ -1,10 +1,10 @@
 # Rodrigo Amarilla
 
-**Backend Engineer ┬À Java / Spring Boot ┬À AWS**
+**Backend Engineer · Java / Spring Boot · AWS**
 
 I build and fix production REST APIs. Java 25 + Spring Boot 3.5, PostgreSQL with Flyway, Docker, and AWS infrastructure as code.
 
-­ƒôì Formosa, Argentina ┬À UTC-3 ┬À Remote (LATAM + US-East overlap) ┬À Available for new opportunities
+📍 Formosa, Argentina · UTC-3 · Remote (LATAM + US-East overlap) · Available for new opportunities
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoamarilla)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0a?style=flat&logo=astro&logoColor=fdff00)](https://rodrigoamarilla.tech)
@@ -13,24 +13,24 @@ I build and fix production REST APIs. Java 25 + Spring Boot 3.5, PostgreSQL with
 
 ## What I work on
 
-- **REST APIs in Spring Boot** ÔÇö clean layering, validation, JUnit 5 + Mockito, OpenAPI docs.
-- **Authentication** ÔÇö JWT with refresh rotation, Spring Security, OAuth2 resource server, role-based access.
-- **Data** ÔÇö PostgreSQL modelling with versioned Flyway migrations.
-- **Delivery** ÔÇö multi-stage Docker, CI/CD, and AWS infrastructure as code (Terraform, EKS/k3s, GitHub OIDC).
+- **REST APIs in Spring Boot** — clean layering, validation, JUnit 5 + Mockito, OpenAPI docs.
+- **Authentication** — JWT with refresh rotation, Spring Security, OAuth2 resource server, role-based access.
+- **Data** — PostgreSQL modelling with versioned Flyway migrations.
+- **Delivery** — multi-stage Docker, CI/CD, and AWS infrastructure as code (Terraform, EKS/k3s, GitHub OIDC).
 
 ## Featured work
 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[Orders API](https://github.com/amarillaRodrigo/spring-boot-orders-api)** | Spring Boot reference API: JWT with refresh rotation, orders, Flyway and Testcontainers | Java 21 · Spring Boot · PostgreSQL · Docker |
-| **[Journal API](https://github.com/amarillaRodrigo/journal-starter)** | FastAPI + PostgreSQL deployed end to end on AWS, with observability and a documented teardown | FastAPI ┬À AWS ┬À Terraform ┬À Kubernetes ┬À OIDC |
-| **[PostulaDo](https://github.com/amarillaRodrigo/PostulaDo)** | Job-posting analysis API with schema-validated LLM output | NestJS ┬À Prisma ┬À Redis ┬À SGLang |
-| **[Task Tracker](https://github.com/amarillaRodrigo/task_tracker)** | Full-stack monorepo with shared types and a [live demo](https://task-tracker-web-two.vercel.app) | Fastify ┬À Next.js ┬À Prisma ┬À pnpm |
-| **[Multi-Container App](https://github.com/amarillaRodrigo/multicontainer_todo)** | Containerised API with IaC and CI/CD on self-hosted runners | Node.js ┬À Docker ┬À Terraform ┬À Ansible |
+| **[Journal API](https://github.com/amarillaRodrigo/journal-starter)** | FastAPI + PostgreSQL deployed end to end on AWS, with observability and a documented teardown | FastAPI · AWS · Terraform · Kubernetes · OIDC |
+| **[PostulaDo](https://github.com/amarillaRodrigo/PostulaDo)** | Job-posting analysis API with schema-validated LLM output | NestJS · Prisma · Redis · SGLang |
+| **[Task Tracker](https://github.com/amarillaRodrigo/task_tracker)** | Full-stack monorepo with shared types and a [live demo](https://task-tracker-web-two.vercel.app) | Fastify · Next.js · Prisma · pnpm |
+| **[Multi-Container App](https://github.com/amarillaRodrigo/multicontainer_todo)** | Containerised API with IaC and CI/CD on self-hosted runners | Node.js · Docker · Terraform · Ansible |
 
 ## Experience
 
-**Backend Engineer ÔÇö N├ôRDICO** (Jul 2026 ÔÇô Oct 2026)
+**Backend Engineer — NÓRDICO** (Jul 2026 – Oct 2026)
 B2B distribution platform, microservices monorepo, team of three. Built the authentication microservice in Java 25 + Spring Boot 3.5: JWT (HS256) with refresh-token rotation, BCrypt, OAuth2 resource server, rate limiting, and five roles. PostgreSQL 15 with Flyway, multi-stage Docker, OpenAPI 3.1, WebSocket, and AWS SDK v2 over S3. Strict TDD with JUnit 5 and Mockito. *(Repository private — [public case study](https://github.com/amarillaRodrigo/nordico-backend-case-study).)*
 
 ## Stack
@@ -50,9 +50,9 @@ B2B distribution platform, microservices monorepo, team of three. Built the auth
 
 ## Education
 
-- **T├®cnico Superior en Desarrollo de Software Multiplataforma** ÔÇö Instituto Polit├®cnico Formosa (2022ÔÇô2025) ┬À GPA 8.60/10
-- **AWS Certified Developer ÔÇô Associate** ÔÇö in progress
+- **Técnico Superior en Desarrollo de Software Multiplataforma** — Instituto Politécnico Formosa (2022–2025) · GPA 8.60/10
+- **AWS Certified Developer – Associate** — in progress
 
 ---
 
-[Espa├▒ol](README.es.md)
+[Español](README.es.md)
